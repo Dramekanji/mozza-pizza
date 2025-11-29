@@ -1,0 +1,1079 @@
+{
+  "categories": [
+    {
+      "name": "Spécial Petites",
+      "items": [
+        {
+          "name": "2 Petite Pizza",
+          "description": "",
+          "price": 27.99
+        },
+        {
+          "name": "1 Petite Pizza et 10 Ailes",
+          "description": "",
+          "price": 27.99
+        }
+      ]
+    },
+    {
+      "name": "Spécial Moyennes",
+      "items": [
+        {
+          "name": "2 Moyennes Pizza",
+          "description": "",
+          "price": 39.99
+        },
+        {
+          "name": "1 Moyenne Pizza et 14 Ailes",
+          "description": "",
+          "price": 39.99
+        },
+        {
+          "name": "1 Moyenne Pizza et 2 Poutines",
+          "description": "",
+          "price": 39.99
+        }
+      ]
+    },
+    {
+      "name": "Spécial Grandes",
+      "items": [
+        {
+          "name": "2 Grandes Pizza",
+          "description": "",
+          "price": 49.99
+        },
+        {
+          "name": "1 Grande Pizza et 18 Ailes",
+          "description": "",
+          "price": 49.99
+        },
+        {
+          "name": "1 Grande Pizza et 3 Poutines",
+          "description": "",
+          "price": 49.99
+        }
+      ]
+    },
+    {
+      "name": "Spécial X-Grandes",
+      "items": [
+        {
+          "name": "2 Xtra Grande Pizza",
+          "description": "",
+          "price": 56.99
+        },
+        {
+          "name": "1 Xtra Grande Pizza et 22 Ailes",
+          "description": "",
+          "price": 56.99
+        },
+        {
+          "name": "1 Xtra Grande Pizza et 3 Poutines",
+          "description": "",
+          "price": 56.99
+        }
+      ]
+    },
+    {
+      "name": "Pizzas",
+      "items": [
+        {
+          "name": "Mozzarella Pizza",
+          "description": "Sauce, mozzarella.",
+          "sizes": [
+            {
+              "size": "Petite",
+              "price": 14.95
+            },
+            {
+              "size": "Moyenne",
+              "price": 21.45
+            },
+            {
+              "size": "Grande",
+              "price": 27.95
+            },
+            {
+              "size": "X-Grande",
+              "price": 31.45
+            }
+          ]
+        },
+        {
+          "name": "Pepperoni Mozzarella",
+          "description": "",
+          "sizes": [
+            {
+              "size": "Petite",
+              "price": 14.95
+            },
+            {
+              "size": "Moyenne",
+              "price": 21.45
+            },
+            {
+              "size": "Grande",
+              "price": 27.95
+            },
+            {
+              "size": "X-Grande",
+              "price": 31.45
+            }
+          ]
+        },
+        {
+          "name": "Bacon Mozzarella",
+          "description": "",
+          "sizes": [
+            {
+              "size": "Petite",
+              "price": 14.95
+            },
+            {
+              "size": "Moyenne",
+              "price": 21.45
+            },
+            {
+              "size": "Grande",
+              "price": 27.95
+            },
+            {
+              "size": "X-Grande",
+              "price": 31.45
+            }
+          ]
+        },
+        {
+          "name": "Poulet BBQ",
+          "description": "Fromage, poitrine de poulet cajun et sauce BBQ.",
+          "sizes": [
+            {
+              "size": "Petite",
+              "price": 14.95
+            },
+            {
+              "size": "Moyenne",
+              "price": 21.45
+            },
+            {
+              "size": "Grande",
+              "price": 27.95
+            },
+            {
+              "size": "X-Grande",
+              "price": 31.45
+            }
+          ]
+        },
+        {
+          "name": "Toute Garnie",
+          "description": "Pepperoni, champignons et poivrons verts.",
+          "sizes": [
+            {
+              "size": "Petite",
+              "price": 16.95
+            },
+            {
+              "size": "Moyenne",
+              "price": 23.95
+            },
+            {
+              "size": "Grande",
+              "price": 30.95
+            },
+            {
+              "size": "X-Grande",
+              "price": 33.95
+            }
+          ]
+        },
+        {
+          "name": "La Populaire",
+          "description": "Pepperoni, bacon et olives.",
+          "sizes": [
+            {
+              "size": "Petite",
+              "price": 16.95
+            },
+            {
+              "size": "Moyenne",
+              "price": 23.95
+            },
+            {
+              "size": "Grande",
+              "price": 30.95
+            },
+            {
+              "size": "X-Grande",
+              "price": 33.95
+            }
+          ]
+        },
+        {
+          "name": "Végétarienne",
+          "description": "Champignons, poivrons verts, olives, tomates et oignons.",
+          "sizes": [
+            {
+              "size": "Petite",
+              "price": 16.95
+            },
+            {
+              "size": "Moyenne",
+              "price": 23.95
+            },
+            {
+              "size": "Grande",
+              "price": 30.95
+            },
+            {
+              "size": "X-Grande",
+              "price": 33.95
+            }
+          ]
+        },
+        {
+          "name": "Hawaïenne",
+          "description": "Jambon et ananas.",
+          "sizes": [
+            {
+              "size": "Petite",
+              "price": 16.95
+            },
+            {
+              "size": "Moyenne",
+              "price": 23.95
+            },
+            {
+              "size": "Grande",
+              "price": 30.95
+            },
+            {
+              "size": "X-Grande",
+              "price": 33.95
+            }
+          ]
+        },
+        {
+          "name": "Style New York",
+          "description": "Pepperoni, fromage et encore pepperoni sur le dessus.",
+          "sizes": [
+            {
+              "size": "Petite",
+              "price": 16.95
+            },
+            {
+              "size": "Moyenne",
+              "price": 23.95
+            },
+            {
+              "size": "Grande",
+              "price": 30.95
+            },
+            {
+              "size": "X-Grande",
+              "price": 33.95
+            }
+          ]
+        },
+        {
+          "name": "La James",
+          "description": "Pepperoni, bacon, piment fort.",
+          "sizes": [
+            {
+              "size": "Petite",
+              "price": 16.95
+            },
+            {
+              "size": "Moyenne",
+              "price": 23.95
+            },
+            {
+              "size": "Grande",
+              "price": 30.95
+            },
+            {
+              "size": "X-Grande",
+              "price": 33.95
+            }
+          ]
+        },
+        {
+          "name": "La Western",
+          "description": "Tomates, bacon et oignons.",
+          "sizes": [
+            {
+              "size": "Petite",
+              "price": 16.95
+            },
+            {
+              "size": "Moyenne",
+              "price": 23.95
+            },
+            {
+              "size": "Grande",
+              "price": 30.95
+            },
+            {
+              "size": "X-Grande",
+              "price": 33.95
+            }
+          ]
+        },
+        {
+          "name": "Grecque",
+          "description": "Poivrons verts, olives vertes et noires, tomates, oignons rouges, féta et origan.",
+          "sizes": [
+            {
+              "size": "Petite",
+              "price": 16.95
+            },
+            {
+              "size": "Moyenne",
+              "price": 23.95
+            },
+            {
+              "size": "Grande",
+              "price": 30.95
+            },
+            {
+              "size": "X-Grande",
+              "price": 33.95
+            }
+          ]
+        },
+        {
+          "name": "La Aly Sun",
+          "description": "Bacon, ananas, oignons rouges.",
+          "sizes": [
+            {
+              "size": "Petite",
+              "price": 16.95
+            },
+            {
+              "size": "Moyenne",
+              "price": 23.95
+            },
+            {
+              "size": "Grande",
+              "price": 30.95
+            },
+            {
+              "size": "X-Grande",
+              "price": 33.95
+            }
+          ]
+        },
+        {
+          "name": "La Délicieuse",
+          "description": "Pepperoni, bacon, oignons.",
+          "sizes": [
+            {
+              "size": "Petite",
+              "price": 16.95
+            },
+            {
+              "size": "Moyenne",
+              "price": 23.95
+            },
+            {
+              "size": "Grande",
+              "price": 30.95
+            },
+            {
+              "size": "X-Grande",
+              "price": 33.95
+            }
+          ]
+        },
+        {
+          "name": "Poulet Fajitas",
+          "description": "Poulet, poivrons verts, oignons, tomates et piments forts.",
+          "sizes": [
+            {
+              "size": "Petite",
+              "price": 16.95
+            },
+            {
+              "size": "Moyenne",
+              "price": 23.95
+            },
+            {
+              "size": "Grande",
+              "price": 30.95
+            },
+            {
+              "size": "X-Grande",
+              "price": 33.95
+            }
+          ]
+        },
+        {
+          "name": "Amateurs de Viandes",
+          "description": "Pepperoni, bacon, jambon et saucisse Italienne.",
+          "sizes": [
+            {
+              "size": "Petite",
+              "price": 18.45
+            },
+            {
+              "size": "Moyenne",
+              "price": 26.45
+            },
+            {
+              "size": "Grande",
+              "price": 33.95
+            },
+            {
+              "size": "X-Grande",
+              "price": 36.95
+            }
+          ]
+        },
+        {
+          "name": "Deluxe",
+          "description": "Toute garnie, bacon, oignons et olives.",
+          "sizes": [
+            {
+              "size": "Petite",
+              "price": 18.45
+            },
+            {
+              "size": "Moyenne",
+              "price": 26.45
+            },
+            {
+              "size": "Grande",
+              "price": 33.95
+            },
+            {
+              "size": "X-Grande",
+              "price": 36.95
+            }
+          ]
+        },
+        {
+          "name": "La Gourmande",
+          "description": "Toute garnie, oignons, olives, tomates, bacon et jambon.",
+          "sizes": [
+            {
+              "size": "Petite",
+              "price": 18.45
+            },
+            {
+              "size": "Moyenne",
+              "price": 26.45
+            },
+            {
+              "size": "Grande",
+              "price": 33.95
+            },
+            {
+              "size": "X-Grande",
+              "price": 36.95
+            }
+          ]
+        },
+        {
+          "name": "La Sublime",
+          "description": "Pepperoni, bacon, saucisse italienne, piments, oignons et fromage féta.",
+          "sizes": [
+            {
+              "size": "Petite",
+              "price": 18.45
+            },
+            {
+              "size": "Moyenne",
+              "price": 26.45
+            },
+            {
+              "size": "Grande",
+              "price": 33.95
+            },
+            {
+              "size": "X-Grande",
+              "price": 36.95
+            }
+          ]
+        },
+        {
+          "name": "La Mozza Spéciale",
+          "description": "Double mozzarella, jambon, tomates, oignons rouges, brocoli, bacon, fromage féta, piments forts et olives.",
+          "sizes": [
+            {
+              "size": "Petite",
+              "price": 18.45
+            },
+            {
+              "size": "Moyenne",
+              "price": 26.45
+            },
+            {
+              "size": "Grande",
+              "price": 33.95
+            },
+            {
+              "size": "X-Grande",
+              "price": 36.95
+            }
+          ]
+        },
+        {
+          "name": "Canadienne",
+          "description": "Toute garnie, jambon, tomates et bacon.",
+          "sizes": [
+            {
+              "size": "Petite",
+              "price": 18.45
+            },
+            {
+              "size": "Moyenne",
+              "price": 26.45
+            },
+            {
+              "size": "Grande",
+              "price": 33.95
+            },
+            {
+              "size": "X-Grande",
+              "price": 36.95
+            }
+          ]
+        },
+        {
+          "name": "La Pizza Nacho Poulet Épicé",
+          "description": "Sauce salsa, fromage tex mex, poivrons verts, oignons rouges, olives noires, poulet cajun et piments forts.",
+          "sizes": [
+            {
+              "size": "Petite",
+              "price": 18.45
+            },
+            {
+              "size": "Moyenne",
+              "price": 26.45
+            },
+            {
+              "size": "Grande",
+              "price": 33.95
+            },
+            {
+              "size": "X-Grande",
+              "price": 36.95
+            }
+          ]
+        },
+        {
+          "name": "Mexicaine",
+          "description": "Bacon, viande hachée, oignons, tomates, olives noires et piments forts.",
+          "sizes": [
+            {
+              "size": "Petite",
+              "price": 18.45
+            },
+            {
+              "size": "Moyenne",
+              "price": 26.45
+            },
+            {
+              "size": "Grande",
+              "price": 33.95
+            },
+            {
+              "size": "X-Grande",
+              "price": 36.95
+            }
+          ]
+        },
+        {
+          "name": "Viandes Extreme",
+          "description": "Pepperoni, jambon, bacon, saucisse italienne, boeuf haché, poulet, boulettes de viande.",
+          "sizes": [
+            {
+              "size": "Petite",
+              "price": 18.45
+            },
+            {
+              "size": "Moyenne",
+              "price": 26.45
+            },
+            {
+              "size": "Grande",
+              "price": 33.95
+            },
+            {
+              "size": "X-Grande",
+              "price": 36.95
+            }
+          ]
+        },
+        {
+          "name": "La Pizza Roch",
+          "description": "Toute garnie plus olives, bacon et sauce à la viande.",
+          "sizes": [
+            {
+              "size": "Petite",
+              "price": 18.45
+            },
+            {
+              "size": "Moyenne",
+              "price": 26.45
+            },
+            {
+              "size": "Grande",
+              "price": 33.95
+            },
+            {
+              "size": "X-Grande",
+              "price": 36.95
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Entrées",
+      "items": [
+        {
+          "name": "Pop Curds (1/2lb)",
+          "description": "",
+          "price": 11.99
+        },
+        {
+          "name": "Poutine",
+          "description": "",
+          "price": 11.99
+        },
+        {
+          "name": "Poutine Italienne",
+          "description": "",
+          "price": 14.99
+        },
+        {
+          "name": "Poutine Poulet Buffalo",
+          "description": "",
+          "price": 14.99
+        },
+        {
+          "name": "Poutine Poulet BBQ Suprême",
+          "description": "",
+          "price": 14.99
+        },
+        {
+          "name": "Petite frite",
+          "description": "",
+          "price": 5.99
+        },
+        {
+          "name": "Grande frite",
+          "description": "",
+          "price": 8.99
+        },
+        {
+          "name": "Frite familiale",
+          "description": "",
+          "price": 14.99
+        },
+        {
+          "name": "Rondelles d’oignons",
+          "description": "",
+          "price": 9.99
+        },
+        {
+          "name": "Zucchinis",
+          "description": "",
+          "price": 9.99
+        },
+        {
+          "name": "Poppers Jalapeno (4)",
+          "description": "",
+          "price": 8.49
+        },
+        {
+          "name": "Bâtonnets de fromage",
+          "description": "",
+          "sizes": [
+            {
+              "size": "6 pièces",
+              "price": 9.99
+            }
+          ]
+        },
+        {
+          "name": "Nachos",
+          "description": "",
+          "price": 16.99
+        },
+        {
+          "name": "Cheesy Bread",
+          "description": "",
+          "price": 10.99
+        },
+        {
+          "name": "Burger au poulet",
+          "description": "",
+          "price": 6.99
+        },
+        {
+          "name": "Trempettes",
+          "description": "",
+          "sizes": [
+            {
+              "size": "Ail",
+              "price": 1.99
+            },
+            {
+              "size": "Marinara",
+              "price": 1.99
+            },
+            {
+              "size": "Ranch",
+              "price": 1.99
+            },
+            {
+              "size": "Cheddar",
+              "price": 1.99
+            }
+          ]
+        },
+        {
+          "name": "Pogo",
+          "description": "",
+          "sizes": [
+            {
+              "size": "2 pièces",
+              "price": 5.99
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Salades",
+      "items": [
+        {
+          "name": "Salade César",
+          "description": "",
+          "price": 8.99
+        },
+        {
+          "name": "Salade Grecque",
+          "description": "",
+          "price": 8.99
+        }
+      ]
+    },
+    {
+      "name": "Wraps",
+      "items": [
+        {
+          "name": "César Wrap",
+          "description": "",
+          "price": 8.99
+        },
+        {
+          "name": "Club Wrap",
+          "description": "",
+          "price": 8.99
+        },
+        {
+          "name": "Grecque Feta Wrap",
+          "description": "",
+          "price": 8.99
+        }
+      ]
+    },
+    {
+      "name": "Pâtes Savoureuses",
+      "items": [
+        {
+          "name": "Lasagne",
+          "description": "",
+          "price": 11.99
+        }
+      ]
+    },
+    {
+      "name": "Ailes de Poulet",
+      "items": [
+        {
+          "name": "Ailes de poulet",
+          "description": "",
+          "sizes": [
+            {
+              "size": "6 ailes",
+              "price": 9.99
+            },
+            {
+              "size": "12 ailes",
+              "price": 18.99
+            },
+            {
+              "size": "20 ailes",
+              "price": 27.99
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Doigts De Poulet",
+      "items": [
+        {
+          "name": "5 Doigts de Poulet",
+          "description": "Avec frites et salade.\nVersion poutine +2.75$.",
+          "price": 16.99
+        }
+      ]
+    },
+    {
+      "name": "Sandwichs Roulés Chauds",
+      "items": [
+        {
+          "name": "Club Sandwich",
+          "description": "",
+          "price": 17.99
+        }
+      ]
+    },
+    {
+      "name": "Sous-Marin Chaud",
+      "items": [
+        {
+          "name": "Steak",
+          "description": "",
+          "sizes": [
+            {
+              "size": "14\"",
+              "price": 16.99
+            }
+          ]
+        },
+        {
+          "name": "Pepperoni",
+          "description": "",
+          "sizes": [
+            {
+              "size": "14\"",
+              "price": 16.99
+            }
+          ]
+        },
+        {
+          "name": "Poulet",
+          "description": "",
+          "sizes": [
+            {
+              "size": "14\"",
+              "price": 16.99
+            }
+          ]
+        },
+        {
+          "name": "Jambon",
+          "description": "",
+          "sizes": [
+            {
+              "size": "14\"",
+              "price": 16.99
+            }
+          ]
+        },
+        {
+          "name": "Bacon",
+          "description": "",
+          "sizes": [
+            {
+              "size": "14\"",
+              "price": 16.99
+            }
+          ]
+        },
+        {
+          "name": "Pizza",
+          "description": "",
+          "sizes": [
+            {
+              "size": "14\"",
+              "price": 16.99
+            }
+          ]
+        },
+        {
+          "name": "Gros Shawarama au Poulet 10”",
+          "description": "Poulet sandwich preparé avec laitue, tomates, oignons, cornichons, navets et crème à l’ail.",
+          "price": 11.99
+        }
+      ]
+    },
+    {
+      "name": "Desserts",
+      "items": [
+        {
+          "name": "Gâteau au Fromage",
+          "description": "",
+          "price": 4.99
+        },
+        {
+          "name": "Brownies",
+          "description": "",
+          "price": 4.99
+        }
+      ]
+    },
+    {
+      "name": "Boissons",
+      "items": [
+        {
+          "name": "Pepsi",
+          "description": "",
+          "sizes": [
+            {
+              "size": "591ml",
+              "price": 2.49
+            },
+            {
+              "size": "2L",
+              "price": 3.99
+            }
+          ]
+        },
+        {
+          "name": "Pepsi Diète",
+          "description": "",
+          "sizes": [
+            {
+              "size": "591ml",
+              "price": 2.49
+            },
+            {
+              "size": "2L",
+              "price": 3.99
+            }
+          ]
+        },
+        {
+          "name": "7 Up",
+          "description": "",
+          "sizes": [
+            {
+              "size": "591ml",
+              "price": 2.49
+            },
+            {
+              "size": "2L",
+              "price": 3.99
+            }
+          ]
+        },
+        {
+          "name": "Ginger Ale",
+          "description": "",
+          "sizes": [
+            {
+              "size": "591ml",
+              "price": 2.49
+            },
+            {
+              "size": "2L",
+              "price": 3.99
+            }
+          ]
+        },
+        {
+          "name": "Mountain Dew",
+          "description": "",
+          "sizes": [
+            {
+              "size": "591ml",
+              "price": 2.49
+            },
+            {
+              "size": "2L",
+              "price": 3.99
+            }
+          ]
+        },
+        {
+          "name": "Mountain Dew Voltage",
+          "description": "",
+          "sizes": [
+            {
+              "size": "591ml",
+              "price": 2.49
+            }
+          ]
+        },
+        {
+          "name": "Brisk",
+          "description": "",
+          "sizes": [
+            {
+              "size": "591ml",
+              "price": 2.49
+            }
+          ]
+        },
+        {
+          "name": "Dr. Pepper",
+          "description": "",
+          "sizes": [
+            {
+              "size": "591ml",
+              "price": 2.49
+            }
+          ]
+        },
+        {
+          "name": "Crush Orange",
+          "description": "",
+          "sizes": [
+            {
+              "size": "591ml",
+              "price": 2.49
+            }
+          ]
+        },
+        {
+          "name": "Crush Cream Soda",
+          "description": "",
+          "sizes": [
+            {
+              "size": "591ml",
+              "price": 2.49
+            }
+          ]
+        },
+        {
+          "name": "Mug Root Beer",
+          "description": "",
+          "sizes": [
+            {
+              "size": "591ml",
+              "price": 2.49
+            }
+          ]
+        },
+        {
+          "name": "Gatorade",
+          "description": "",
+          "sizes": [
+            {
+              "size": "591 ml",
+              "price": 2.99
+            }
+          ]
+        },
+        {
+          "name": "Eau Eska",
+          "description": "",
+          "sizes": [
+            {
+              "size": "500 ml",
+              "price": 2.49
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
