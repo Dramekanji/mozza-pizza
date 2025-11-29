@@ -34,3 +34,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# old HTML files with API keys
+Menu*.html
+Menu*.css
+Menu*_files/
+*.tsx.old
