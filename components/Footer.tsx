@@ -1,7 +1,8 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { FiFacebook, FiInstagram, FiYoutube, FiMail, FiPhone, FiMapPin } from "react-icons/fi";
+import { FiFacebook, FiInstagram, FiMail, FiPhone, FiMapPin } from "react-icons/fi";
+import { FaTiktok } from "react-icons/fa";
 import Image from "next/image";
 import { useState, useEffect } from "react";
 import { useLocation } from "@/lib/LocationContext";
@@ -79,7 +80,7 @@ const Footer = () => {
             </p>
             <div className="flex space-x-4">
               <a
-                href="https://facebook.com"
+                href="https://www.facebook.com/MozzaPizzaHull/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 bg-white/10 hover:bg-primary-red rounded-full flex items-center justify-center transition-all duration-300"
@@ -88,7 +89,7 @@ const Footer = () => {
                 <FiFacebook className="w-5 h-5" />
               </a>
               <a
-                href="https://instagram.com"
+                href="https://www.instagram.com/mozza_pizza_hull?igsh=MXVtaGFnZWlkbHl3bg=="
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 bg-white/10 hover:bg-primary-red rounded-full flex items-center justify-center transition-all duration-300"
@@ -97,13 +98,13 @@ const Footer = () => {
                 <FiInstagram className="w-5 h-5" />
               </a>
               <a
-                href="https://youtube.com"
+                href="https://www.tiktok.com/@mozzapizzahull?_r=1&_t=ZP-91nmLC0LaQg"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 bg-white/10 hover:bg-primary-red rounded-full flex items-center justify-center transition-all duration-300"
-                aria-label="YouTube"
+                aria-label="TikTok"
               >
-                <FiYoutube className="w-5 h-5" />
+                <FaTiktok className="w-5 h-5" />
               </a>
             </div>
           </div>
